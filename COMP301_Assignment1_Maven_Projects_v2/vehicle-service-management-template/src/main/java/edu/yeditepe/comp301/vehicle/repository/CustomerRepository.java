@@ -1,0 +1,7 @@
+package edu.yeditepe.comp301.vehicle.repository;
+
+import edu.yeditepe.comp301.vehicle.entity.Customer;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface CustomerRepository extends JpaRepository<Customer, Long> {
+}
